@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Website Brandkit Extractor",
+  "version": "1.0.0",
+  "description": "Extract and export color palettes from websites.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Website Brandkit Extractor"
+  }
+}

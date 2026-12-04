@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Brandkit Extractor</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>Brandkit Extractor</h1>
+            <p>Discover website color palettes</p>
+        </header>
+
+        <button id="extractBtn">
+            Extract Website Colors
+        </button>
+
+        <p id="status">Open a website and start extraction.</p>
+
+        <section>
+            <h2>Extracted Palette</h2>
+            <p id="source"></p>
+            <div id="palette"></div>
+        </section>
+
+        <div class="export-buttons">
+            <button id="jsonBtn">Download JSON</button>
+            <button id="cssBtn">Download CSS</button>
+        </div>
+
+        <footer>
+            Colors are estimated from visible website styles.
+        </footer>
+
+    </main>
+
+    <script src="popup.js"></script>
+</body>
+</html>
